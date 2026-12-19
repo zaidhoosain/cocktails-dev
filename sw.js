@@ -1,6 +1,6 @@
 /* cocktails — offline cache. The build stamps a new version into this file whenever the book changes,
    so the phone notices, downloads the new edition in the background and offers it on the next open. */
-const VERSION = '5ca6890179cb';
+const VERSION = '394e44850b18';
 const CACHE = 'cocktailsdev-' + VERSION;
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-512.png"];
 
